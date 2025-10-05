@@ -1,6 +1,7 @@
 <html>
 <body>
 <!--StartFragment--><html><head></head><body><h1>Project 1 Part 1 – Zume Resume Builder</h1>
+<p> Prajwal Sallapalli - xx6674 <br/> Yash Yadav - er2095 <br/> Sai sanjay Reddy Mettu - ae8315 <br/> Siddhartha Jenakula - hg8409 <p/>
 <p>Welcome to the documentation for <strong>Project 1 Part 1</strong>, where we develop and document a static website for <strong>Zume</strong>, a resume builder platform that allows users to easily create, preview, and download professional resumes using pre-built templates. This static project will later be deployed using AWS EC2 (Part 2) and AWS S3 (Part 3).</p>
 <hr>
 <h2>🌐 Project Summary</h2>
